@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T07:53-03:00",
+ "gerado_em": "2026-11-29T08:51-03:00",
  "total_analisado": 1613,
  "total_ofertas": 30,
  "ofertas": [
@@ -365,25 +365,6 @@
    "variacoes": 3
   },
   {
-   "id": "awin:17652:43655608730",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Regata Dri-FIT Aeroswift Run Feminina",
-   "preco": 159.99,
-   "preco_referencia": 299.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/regata-dri-fit-aeroswift-run-feminina-096313.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=43655608730&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/096313ID_c6e8ea22_5e32_4e20_8534_2f48f5e44f3a_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 46.7,
-   "variacoes": 1
-  },
-  {
    "id": "awin:17652:45071528663",
    "canal": "awin",
    "loja": "Nike BR",
@@ -401,6 +382,25 @@
    "tamanhos": "",
    "desconto_pct": 46.7,
    "variacoes": 2
+  },
+  {
+   "id": "awin:17652:43655608730",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Regata Dri-FIT Aeroswift Run Feminina",
+   "preco": 159.99,
+   "preco_referencia": 299.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/regata-dri-fit-aeroswift-run-feminina-096313.html?cor=ID",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=43655608730&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/096313ID_c6e8ea22_5e32_4e20_8534_2f48f5e44f3a_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 46.7,
+   "variacoes": 1
   },
   {
    "id": "awin:17652:44061030992",
@@ -460,25 +460,6 @@
    "variacoes": 4
   },
   {
-   "id": "awin:17652:44781221968",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis Nike Pegasus Trail Masculino",
-   "preco": 599.99,
-   "preco_referencia": 1099.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-pegasus-trail-masculino-097813.html?cor=NY",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=44781221968&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097813NY_707c4559_d296_4077_a916_1f9c2efeee99_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 45.5,
-   "variacoes": 3
-  },
-  {
    "id": "awin:17652:45225286732",
    "canal": "awin",
    "loja": "Nike BR",
@@ -517,6 +498,25 @@
    "variacoes": 1
   },
   {
+   "id": "awin:17652:44781221968",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#rodagem",
+   "produto": "Tênis Nike Pegasus Trail Masculino",
+   "preco": 599.99,
+   "preco_referencia": 1099.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-pegasus-trail-masculino-097813.html?cor=NY",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=44781221968&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097813NY_707c4559_d296_4077_a916_1f9c2efeee99_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 45.5,
+   "variacoes": 3
+  },
+  {
    "id": "awin:17652:46271899099",
    "canal": "awin",
    "loja": "Nike BR",
@@ -536,6 +536,25 @@
    "variacoes": 1
   },
   {
+   "id": "awin:17652:44904313307",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#rodagem",
+   "produto": "Tênis Nike Air Zoom Pegasus 42 Masculino",
+   "preco": 599.99,
+   "preco_referencia": 1099.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-air-zoom-pegasus-42-masculino-106930.html?cor=ID",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=44904313307&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/106930ID_46bc7a61_c8eb_4441_b872_699df1dba422_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 45.5,
+   "variacoes": 1
+  },
+  {
    "id": "awin:17652:46419355088",
    "canal": "awin",
    "loja": "Nike BR",
@@ -550,25 +569,6 @@
    "link_afiliado": "https://www.awin1.com/pclick.php?p=46419355088&a=3164229&m=17652",
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/107718ID_dedef823_6564_4e7d_b1eb_3b49dc2674d4_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 45.5,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:17652:46888099758",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis Nike Air Zoom Pegasus 42 Masculino",
-   "preco": 599.99,
-   "preco_referencia": 1099.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-air-zoom-pegasus-42-masculino-107769.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46888099758&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/107769ID_0e9594f7_1401_4f50_808a_1fd9021f9197_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 45.5,
    "variacoes": 1
