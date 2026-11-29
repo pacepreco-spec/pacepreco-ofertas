@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-11-29T11:54-03:00",
- "total_analisado": 1613,
+ "gerado_em": "2026-11-29T12:47-03:00",
+ "total_analisado": 1612,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -365,25 +365,6 @@
    "variacoes": 3
   },
   {
-   "id": "awin:17652:45071528663",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#prova",
-   "produto": "Tênis Nike Zoom Fly 6 Feminino",
-   "preco": 799.99,
-   "preco_referencia": 1499.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-feminino-058279.html?cor=55",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=45071528663&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05827955_a16a176b_6569_4cb7_8857_9c0f496d8843_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 46.7,
-   "variacoes": 2
-  },
-  {
    "id": "awin:17652:43655608730",
    "canal": "awin",
    "loja": "Nike BR",
@@ -401,6 +382,25 @@
    "tamanhos": "",
    "desconto_pct": 46.7,
    "variacoes": 1
+  },
+  {
+   "id": "awin:17652:45071528663",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#prova",
+   "produto": "Tênis Nike Zoom Fly 6 Feminino",
+   "preco": 799.99,
+   "preco_referencia": 1499.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-feminino-058279.html?cor=55",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45071528663&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05827955_a16a176b_6569_4cb7_8857_9c0f496d8843_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 46.7,
+   "variacoes": 2
   },
   {
    "id": "awin:17652:44061030992",
@@ -517,25 +517,6 @@
    "variacoes": 3
   },
   {
-   "id": "awin:17652:46271899099",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis Nike Air Zoom Pegasus 42 Feminino",
-   "preco": 599.99,
-   "preco_referencia": 1099.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-air-zoom-pegasus-42-feminino-107776.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46271899099&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/107776ID_eb303156_d311_47fb_b594_ed809f511937_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 45.5,
-   "variacoes": 1
-  },
-  {
    "id": "awin:17652:44904313307",
    "canal": "awin",
    "loja": "Nike BR",
@@ -550,6 +531,25 @@
    "link_afiliado": "https://www.awin1.com/pclick.php?p=44904313307&a=3164229&m=17652",
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/106930ID_46bc7a61_c8eb_4441_b872_699df1dba422_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 45.5,
+   "variacoes": 1
+  },
+  {
+   "id": "awin:17652:46271899099",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#rodagem",
+   "produto": "Tênis Nike Air Zoom Pegasus 42 Feminino",
+   "preco": 599.99,
+   "preco_referencia": 1099.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-air-zoom-pegasus-42-feminino-107776.html?cor=ID",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46271899099&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/107776ID_eb303156_d311_47fb_b594_ed809f511937_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 45.5,
    "variacoes": 1
