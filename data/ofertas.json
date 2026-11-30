@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-11-30T06:32-03:00",
- "total_analisado": 1593,
+ "gerado_em": "2026-11-30T08:14-03:00",
+ "total_analisado": 1596,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -213,6 +213,25 @@
    "variacoes": 1
   },
   {
+   "id": "awin:17652:46942164892",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#rodagem",
+   "produto": "Tênis Nike Pegasus Premium Feminino",
+   "preco": 899.99,
+   "preco_referencia": 1799.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-pegasus-premium-feminino-029991.html?cor=P2",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46942164892&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/029991P2_a9166c97_2c01_40c6_869f_65440023f427_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 50.0,
+   "variacoes": 1
+  },
+  {
    "id": "awin:17652:46823305556",
    "canal": "awin",
    "loja": "Nike BR",
@@ -289,23 +308,23 @@
    "variacoes": 2
   },
   {
-   "id": "awin:17652:45071528663",
+   "id": "awin:17652:46245900350",
    "canal": "awin",
    "loja": "Nike BR",
    "beneficio_loja": "",
    "marca": "nike",
-   "uso_sugerido": "#prova",
-   "produto": "Tênis Nike Zoom Fly 6 Feminino",
-   "preco": 799.99,
-   "preco_referencia": 1499.99,
+   "uso_sugerido": "",
+   "produto": "Camiseta Dri-FIT Nike Run DNA Masculina",
+   "preco": 79.99,
+   "preco_referencia": 149.99,
    "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-feminino-058279.html?cor=55",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=45071528663&a=3164229&m=17652",
+   "url_produto": "https://www.nike.com.br/camiseta-dri-fit-nike-run-dna-masculina-110146.html?cor=51",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46245900350&a=3164229&m=17652",
    "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05827955_a16a176b_6569_4cb7_8857_9c0f496d8843_bgclean.jpg",
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/11014651_25712a7d_671d_4eb0_806a_f385a4bf1755_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 46.7,
-   "variacoes": 2
+   "variacoes": 1
   },
   {
    "id": "awin:17652:44061030992",
@@ -325,6 +344,25 @@
    "tamanhos": "",
    "desconto_pct": 46.7,
    "variacoes": 1
+  },
+  {
+   "id": "awin:17652:45071528663",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#prova",
+   "produto": "Tênis Nike Zoom Fly 6 Feminino",
+   "preco": 799.99,
+   "preco_referencia": 1499.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-feminino-058279.html?cor=55",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45071528663&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05827955_a16a176b_6569_4cb7_8857_9c0f496d8843_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 46.7,
+   "variacoes": 2
   },
   {
    "id": "awin:17652:42119124734",
@@ -534,44 +572,6 @@
    "tamanhos": "",
    "desconto_pct": 40.0,
    "variacoes": 12
-  },
-  {
-   "id": "awin:17652:42230546644",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#estabilidade",
-   "produto": "Tênis Nike Structure 26 Run Masculino",
-   "preco": 599.99,
-   "preco_referencia": 999.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-structure-26-run-masculino-059264.html?cor=51",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=42230546644&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05926451_5a9c63c1_0705_4c57_a1f7_84ac08582889_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 40.0,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:17652:42839952868",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#estabilidade",
-   "produto": "Tênis Nike Structure 26 Masculino",
-   "preco": 599.99,
-   "preco_referencia": 999.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-structure-26-masculino-081317.html?cor=51",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=42839952868&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/08131751_880bb0ce_ebad_43d3_ad65_b81f6eff9a52_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 40.0,
-   "variacoes": 1
   }
  ]
 }
