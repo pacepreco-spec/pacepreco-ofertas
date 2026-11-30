@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-11-30T17:05-03:00",
- "total_analisado": 1592,
+ "gerado_em": "2026-11-30T17:54-03:00",
+ "total_analisado": 1595,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -39,25 +39,6 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05844215_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 62.4,
-   "variacoes": 3
-  },
-  {
-   "id": "awin:17652:41436996343",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#prova",
-   "produto": "Tênis Nike Air Zoom Alphafly 3 Feminino",
-   "preco": 1035.49,
-   "preco_referencia": 2499.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-air-zoom-alphafly-3-feminino-028313.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=41436996343&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/028313ID_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 58.6,
    "variacoes": 3
   },
   {
@@ -175,6 +156,25 @@
    "variacoes": 1
   },
   {
+   "id": "awin:17652:45366196155",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#prova",
+   "produto": "Tênis Nike Air Zoom Alphafly 3 Feminino",
+   "preco": 1199.99,
+   "preco_referencia": 2499.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-air-zoom-alphafly-3-feminino-028313.html?cor=56",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45366196155&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/02831356_854fa364_8257_4199_85c8_6aca55005e3c_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 52.0,
+   "variacoes": 4
+  },
+  {
    "id": "awin:17652:42015279340",
    "canal": "awin",
    "loja": "Nike BR",
@@ -192,25 +192,6 @@
    "tamanhos": "",
    "desconto_pct": 52.0,
    "variacoes": 2
-  },
-  {
-   "id": "awin:17652:44149829003",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Regata Dri-FIT Nike Swoosh Run Feminina",
-   "preco": 134.99,
-   "preco_referencia": 279.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/regata-dri-fit-nike-swoosh-run-feminina-095011.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=44149829003&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/095011ID_c324879e_17be_4308_b19a_bbfbbec8399f_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 51.8,
-   "variacoes": 1
   },
   {
    "id": "awin:17652:46823305556",
@@ -232,25 +213,6 @@
    "variacoes": 5
   },
   {
-   "id": "awin:17652:45387512850",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Camiseta Dri-FIT Nike Run DNA 2 Masculina",
-   "preco": 89.99,
-   "preco_referencia": 179.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/camiseta-dri-fit-nike-run-dna-2-masculina-106540.html?cor=51",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=45387512850&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/10654051_954e6162_da7e_4d3f_8942_63af4ef112c1_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 50.0,
-   "variacoes": 2
-  },
-  {
    "id": "awin:17652:43796234956",
    "canal": "awin",
    "loja": "Nike BR",
@@ -270,25 +232,6 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:44175863706",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Tênis Nike ACG Ultrafly Trail Masculino",
-   "preco": 1309.99,
-   "preco_referencia": 2499.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-acg-ultrafly-trail-masculino-059605.html?cor=A2",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=44175863706&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/059605A2_ddf00ca0_8c01_4c29_8442_5d86c6a6798b_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 47.6,
-   "variacoes": 2
-  },
-  {
    "id": "awin:17652:45071528663",
    "canal": "awin",
    "loja": "Nike BR",
@@ -305,26 +248,7 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05827955_a16a176b_6569_4cb7_8857_9c0f496d8843_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 46.7,
-   "variacoes": 2
-  },
-  {
-   "id": "awin:17652:44061030992",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Meia Nike Lightweight Run Unissex",
-   "preco": 79.99,
-   "preco_referencia": 149.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/meia-nike-lightweight-run-unissex-059693.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=44061030992&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/059693ID_1bfafcd3_651f_41b1_bacc_0e02c69d3562_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 46.7,
-   "variacoes": 1
+   "variacoes": 3
   },
   {
    "id": "awin:17652:42119124734",
@@ -343,7 +267,7 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05927153_902c4d69_138d_4f41_a1ad_b68e9dd32e2b_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 46.0,
-   "variacoes": 11
+   "variacoes": 6
   },
   {
    "id": "awin:17652:46323465748",
@@ -365,25 +289,6 @@
    "variacoes": 4
   },
   {
-   "id": "awin:17652:44781221968",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis Nike Pegasus Trail Masculino",
-   "preco": 599.99,
-   "preco_referencia": 1099.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-pegasus-trail-masculino-097813.html?cor=NY",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=44781221968&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097813NY_707c4559_d296_4077_a916_1f9c2efeee99_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 45.5,
-   "variacoes": 3
-  },
-  {
    "id": "awin:17652:45501531620",
    "canal": "awin",
    "loja": "Nike BR",
@@ -398,6 +303,25 @@
    "link_afiliado": "https://www.awin1.com/pclick.php?p=45501531620&a=3164229&m=17652",
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097798NX_1988816a_a813_4316_91ca_012f6b04bb94_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 45.5,
+   "variacoes": 3
+  },
+  {
+   "id": "awin:17652:44781221968",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#rodagem",
+   "produto": "Tênis Nike Pegasus Trail Masculino",
+   "preco": 599.99,
+   "preco_referencia": 1099.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-pegasus-trail-masculino-097813.html?cor=NY",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=44781221968&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097813NY_707c4559_d296_4077_a916_1f9c2efeee99_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 45.5,
    "variacoes": 3
@@ -420,6 +344,25 @@
    "tamanhos": "",
    "desconto_pct": 45.4,
    "variacoes": 1
+  },
+  {
+   "id": "awin:17652:46373237109",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Camiseta Dri-FIT Nike Run DNA 2 Masculina",
+   "preco": 99.99,
+   "preco_referencia": 179.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/camiseta-dri-fit-nike-run-dna-2-masculina-106540.html?cor=ID",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46373237109&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/106540ID_4517d7c2_1f20_454e_b698_6c7094ff97cc_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 44.4,
+   "variacoes": 2
   },
   {
    "id": "awin:17652:45279127846",
@@ -476,7 +419,7 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097863IF_cbab49c9_a090_4869_861d_46e4bd6fd3d4_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 43.3,
-   "variacoes": 2
+   "variacoes": 1
   },
   {
    "id": "awin:17652:45715942286",
@@ -498,6 +441,25 @@
    "variacoes": 1
   },
   {
+   "id": "awin:17652:45017230263",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#prova",
+   "produto": "Tênis Nike Air Zoom Alphafly Next 3 SE Feminino",
+   "preco": 1499.99,
+   "preco_referencia": 2599.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-air-zoom-alphafly-next-3-se-feminino-097757.html?cor=P1",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45017230263&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097757P1_929d0a8e_738d_4695_81e3_1bbe377fc9e3_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 42.3,
+   "variacoes": 1
+  },
+  {
    "id": "awin:17652:40156163392",
    "canal": "awin",
    "loja": "Nike BR",
@@ -515,25 +477,6 @@
    "tamanhos": "",
    "desconto_pct": 41.2,
    "variacoes": 1
-  },
-  {
-   "id": "awin:17652:42230546638",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#estabilidade",
-   "produto": "Tênis Nike Structure 26 Masculino",
-   "preco": 599.99,
-   "preco_referencia": 999.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-structure-26-masculino-059302.html?cor=16",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=42230546638&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05930216_071b9d01_7897_4e43_910d_b45f5ff76f9b_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 40.0,
-   "variacoes": 12
   },
   {
    "id": "awin:17652:42230546644",
@@ -571,6 +514,63 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/08131751_880bb0ce_ebad_43d3_ad65_b81f6eff9a52_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 40.0,
+   "variacoes": 1
+  },
+  {
+   "id": "awin:17652:43359621197",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#estabilidade",
+   "produto": "Tênis Nike Structure 26 Masculino",
+   "preco": 599.99,
+   "preco_referencia": 999.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-structure-26-masculino-059302.html?cor=NX",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=43359621197&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/059302NX_e9479b80_0e7b_44bc_b4f7_4090cde23b5a_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 40.0,
+   "variacoes": 4
+  },
+  {
+   "id": "awin:17652:46028666564",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Meia Nike Lightweight Run Unissex",
+   "preco": 89.99,
+   "preco_referencia": 149.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/meia-nike-lightweight-run-unissex-059693.html?cor=52",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46028666564&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05969352_3be2fde3_f338_46db_8005_db69271d5d18_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 40.0,
+   "variacoes": 2
+  },
+  {
+   "id": "awin:17652:46307897223",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Tênis Nike Juniper Trail 3 Feminino",
+   "preco": 499.99,
+   "preco_referencia": 799.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-juniper-trail-3-feminino-029447.html?cor=IJ",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46307897223&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/029447IJ_ec134254_28a5_44a6_aeac_80a981b6b258_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 37.5,
    "variacoes": 1
   }
  ]
