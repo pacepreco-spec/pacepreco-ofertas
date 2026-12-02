@@ -1,8 +1,27 @@
 {
- "gerado_em": "2026-12-02T16:00-03:00",
- "total_analisado": 1575,
- "total_ofertas": 7,
+ "gerado_em": "2026-12-02T18:05-03:00",
+ "total_analisado": 1576,
+ "total_ofertas": 8,
  "ofertas": [
+  {
+   "id": "awin:17652:45501531611",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#prova",
+   "produto": "Tênis Nike Zoom Fly 6 Masculino",
+   "preco": 819.99,
+   "preco_referencia": 1499.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-masculino-056330.html?cor=17",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45501531611&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05633017_16a3dae6_3869_4aba_8ad9_3733cbbc1663_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 45.3,
+   "variacoes": 1
+  },
   {
    "id": "awin:17652:46402016534",
    "canal": "awin",
@@ -96,7 +115,7 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097697IJ_d178246c_1f11_4786_b7ae_b2cfb68780e9_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 30.0,
-   "variacoes": 1
+   "variacoes": 2
   },
   {
    "id": "awin:17652:41795705702",
