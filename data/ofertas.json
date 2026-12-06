@@ -1,27 +1,8 @@
 {
- "gerado_em": "2026-12-05T20:45-03:00",
- "total_analisado": 1549,
- "total_ofertas": 6,
+ "gerado_em": "2026-12-06T05:53-03:00",
+ "total_analisado": 1539,
+ "total_ofertas": 5,
  "ofertas": [
-  {
-   "id": "awin:118977:46566696387",
-   "canal": "awin",
-   "loja": "Lauri Esporte",
-   "beneficio_loja": "10% off no Pix; cupom LAURI10 (10% na primeira compra); frete grátis",
-   "marca": "on",
-   "uso_sugerido": "",
-   "produto": "Tênis On Running Cloudvista 2 Feminino Preto",
-   "preco": 692.1,
-   "preco_referencia": 1099.0,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.lauriesporte.com.br/tenis-on-running-cloudvista-2-feminino-preto/p",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46566696387&a=3164229&m=118977",
-   "link_pronto": true,
-   "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-on-running-cloudvista-2-feminino-preto-36-6ad78b3ec8ade-large.jpg",
-   "tamanhos": "36",
-   "desconto_pct": 37.0,
-   "variacoes": 1
-  },
   {
    "id": "awin:118977:46566696478",
    "canal": "awin",
