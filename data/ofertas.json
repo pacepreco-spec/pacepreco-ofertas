@@ -1,27 +1,8 @@
 {
- "gerado_em": "2026-12-07T15:05-03:00",
- "total_analisado": 2807,
- "total_ofertas": 6,
+ "gerado_em": "2026-12-07T17:58-03:00",
+ "total_analisado": 2810,
+ "total_ofertas": 5,
  "ofertas": [
-  {
-   "id": "awin:17652:45501531614",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis Nike ACG Pegasus Trail GTX Masculino",
-   "preco": 689.99,
-   "preco_referencia": 1399.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-acg-pegasus-trail-gtx-masculino-104901.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=45501531614&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/104901ID_d7cd1ede_f909_4b7d_9983_97d855db917f_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 50.7,
-   "variacoes": 1
-  },
   {
    "id": "awin:118977:46566696478",
    "canal": "awin",
