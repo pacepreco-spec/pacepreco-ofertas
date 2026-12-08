@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-08T17:08-03:00",
- "total_analisado": 2785,
- "total_ofertas": 10,
+ "gerado_em": "2026-12-08T18:58-03:00",
+ "total_analisado": 2787,
+ "total_ofertas": 11,
  "ofertas": [
   {
    "id": "awin:17652:47076165383",
@@ -20,6 +20,25 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09656715_148250c4_9d15_47db_98bd_69d4ad821aa3_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 44.8,
+   "variacoes": 1
+  },
+  {
+   "id": "awin:17652:46433411092",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#rodagem",
+   "produto": "Tênis Nike Pegasus Premium Feminino",
+   "preco": 1124.99,
+   "preco_referencia": 1799.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-pegasus-premium-feminino-029991.html?cor=IJ",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46433411092&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/029991IJ_37263f35_52d9_4a68_bc6a_076f0d9478c2_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 37.5,
    "variacoes": 1
   },
   {
@@ -61,25 +80,6 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:47050702745",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Tênis Nike Journey Run Feminino",
-   "preco": 484.49,
-   "preco_referencia": 699.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-journey-run-feminino-028667.html?cor=NF",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47050702745&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/028667NF_cc4b9f8c_7a35_4193_a522_ef587a94b292_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 30.8,
-   "variacoes": 1
-  },
-  {
    "id": "awin:118977:46566696337",
    "canal": "awin",
    "loja": "Lauri Esporte",
@@ -99,25 +99,6 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:45640790167",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#iniciante",
-   "produto": "Tênis Nike Winflo 12 Masculino",
-   "preco": 499.99,
-   "preco_referencia": 664.99,
-   "base_desconto": "mediana_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-masculino-097664.html?cor=17",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=45640790167&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09766417_0e771e71_d298_413c_ab77_ce46e2db9009_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 24.8,
-   "variacoes": 8
-  },
-  {
    "id": "awin:17652:45042403762",
    "canal": "awin",
    "loja": "Nike BR",
@@ -135,6 +116,25 @@
    "tamanhos": "",
    "desconto_pct": 24.8,
    "variacoes": 6
+  },
+  {
+   "id": "awin:17652:45279127862",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#iniciante",
+   "produto": "Tênis Nike Winflo 12 Masculino",
+   "preco": 499.99,
+   "preco_referencia": 664.99,
+   "base_desconto": "mediana_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-masculino-097664.html?cor=52",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45279127862&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09766452_ad1ea390_6454_434a_9c06_4aaf425d7afe_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 24.8,
+   "variacoes": 8
   },
   {
    "id": "awin:17652:45350850164",
@@ -192,6 +192,25 @@
    "tamanhos": "",
    "desconto_pct": 24.8,
    "variacoes": 1
+  },
+  {
+   "id": "awin:17652:38606780575",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Tênis Nike Journey Run Feminino",
+   "preco": 379.99,
+   "preco_referencia": 480.0,
+   "base_desconto": "mediana_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-journey-run-feminino-028667.html?cor=ID",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=38606780575&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/028667ID_4547998d_4251_4e46_b669_811c1d932f6e_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 20.8,
+   "variacoes": 2
   }
  ]
 }
