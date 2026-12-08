@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-08T12:06-03:00",
- "total_analisado": 2787,
+ "gerado_em": "2026-12-08T13:12-03:00",
+ "total_analisado": 2785,
  "total_ofertas": 10,
  "ofertas": [
   {
@@ -99,7 +99,7 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:46323465750",
+   "id": "awin:17652:45640790167",
    "canal": "awin",
    "loja": "Nike BR",
    "beneficio_loja": "",
@@ -109,10 +109,10 @@
    "preco": 499.99,
    "preco_referencia": 664.99,
    "base_desconto": "mediana_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-masculino-097664.html?cor=BP",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46323465750&a=3164229&m=17652",
+   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-masculino-097664.html?cor=17",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45640790167&a=3164229&m=17652",
    "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097664BP_e7b2b3d4_84c9_4f89_b130_a373e8e2274c_bgclean.jpg",
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09766417_0e771e71_d298_413c_ab77_ce46e2db9009_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 24.8,
    "variacoes": 8
