@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-08T21:01-03:00",
- "total_analisado": 2787,
- "total_ofertas": 11,
+ "gerado_em": "2026-12-09T06:56-03:00",
+ "total_analisado": 2777,
+ "total_ofertas": 10,
  "ofertas": [
   {
    "id": "awin:17652:47076165383",
@@ -77,25 +77,6 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/058279IE_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 35.6,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:118977:46566696337",
-   "canal": "awin",
-   "loja": "Lauri Esporte",
-   "beneficio_loja": "10% off no Pix; cupom LAURI10 (10% na primeira compra); frete grátis",
-   "marca": "on",
-   "uso_sugerido": "",
-   "produto": "Tênis On Running Cloudpulse Masculino Preto",
-   "preco": 809.1,
-   "preco_referencia": 1099.0,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.lauriesporte.com.br/tenis-on-running-cloudpulse-masculino-preto/p",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46566696337&a=3164229&m=118977",
-   "link_pronto": true,
-   "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-on-running-cloudpulse-masculino-preto-42-6ad7898ae0667-large.jpg",
-   "tamanhos": "42",
-   "desconto_pct": 26.4,
    "variacoes": 1
   },
   {
