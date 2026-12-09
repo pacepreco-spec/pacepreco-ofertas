@@ -1,27 +1,8 @@
 {
- "gerado_em": "2026-12-09T16:02-03:00",
- "total_analisado": 2770,
- "total_ofertas": 11,
+ "gerado_em": "2026-12-09T17:21-03:00",
+ "total_analisado": 2761,
+ "total_ofertas": 10,
  "ofertas": [
-  {
-   "id": "awin:17652:39166175920",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis Nike Pegasus 41 Feminino",
-   "preco": 469.99,
-   "preco_referencia": 999.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-pegasus-41-feminino-028661.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=39166175920&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/028661ID_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 53.0,
-   "variacoes": 1
-  },
   {
    "id": "awin:17652:46402016534",
    "canal": "awin",
@@ -118,7 +99,7 @@
    "variacoes": 6
   },
   {
-   "id": "awin:17652:46323465750",
+   "id": "awin:17652:45279127862",
    "canal": "awin",
    "loja": "Nike BR",
    "beneficio_loja": "",
@@ -128,10 +109,10 @@
    "preco": 499.99,
    "preco_referencia": 664.99,
    "base_desconto": "mediana_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-masculino-097664.html?cor=BP",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46323465750&a=3164229&m=17652",
+   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-masculino-097664.html?cor=52",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45279127862&a=3164229&m=17652",
    "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097664BP_e7b2b3d4_84c9_4f89_b130_a373e8e2274c_bgclean.jpg",
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09766452_ad1ea390_6454_434a_9c06_4aaf425d7afe_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 24.8,
    "variacoes": 8
