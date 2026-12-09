@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-09T10:36-03:00",
- "total_analisado": 2763,
- "total_ofertas": 10,
+ "gerado_em": "2026-12-09T12:41-03:00",
+ "total_analisado": 2770,
+ "total_ofertas": 11,
  "ofertas": [
   {
    "id": "awin:17652:39166175920",
@@ -20,6 +20,25 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/028661ID_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 53.0,
+   "variacoes": 1
+  },
+  {
+   "id": "awin:17652:46402016534",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#rodagem",
+   "produto": "Tênis Nike Pegasus Premium Masculino",
+   "preco": 1124.99,
+   "preco_referencia": 1799.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-pegasus-premium-masculino-030034.html?cor=IN",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46402016534&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/030034IN_9c73a33e_2357_45b0_988b_087641985c6a_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 37.5,
    "variacoes": 1
   },
   {
@@ -80,7 +99,26 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:45279127862",
+   "id": "awin:17652:45042403762",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#iniciante",
+   "produto": "Tênis Nike Winflo 12 Feminino",
+   "preco": 499.99,
+   "preco_referencia": 664.99,
+   "base_desconto": "mediana_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-feminino-097662.html?cor=51",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=45042403762&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09766251_d7ab7b79_db62_4060_89a5_59f1019c6c36_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 24.8,
+   "variacoes": 6
+  },
+  {
+   "id": "awin:17652:46323465750",
    "canal": "awin",
    "loja": "Nike BR",
    "beneficio_loja": "",
@@ -90,10 +128,10 @@
    "preco": 499.99,
    "preco_referencia": 664.99,
    "base_desconto": "mediana_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-masculino-097664.html?cor=52",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=45279127862&a=3164229&m=17652",
+   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-masculino-097664.html?cor=BP",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=46323465750&a=3164229&m=17652",
    "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09766452_ad1ea390_6454_434a_9c06_4aaf425d7afe_bgclean.jpg",
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097664BP_e7b2b3d4_84c9_4f89_b130_a373e8e2274c_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 24.8,
    "variacoes": 8
@@ -116,25 +154,6 @@
    "tamanhos": "",
    "desconto_pct": 24.8,
    "variacoes": 1
-  },
-  {
-   "id": "awin:17652:44912269754",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#iniciante",
-   "produto": "Tênis Nike Winflo 12 Feminino",
-   "preco": 499.99,
-   "preco_referencia": 664.99,
-   "base_desconto": "mediana_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-winflo-12-feminino-097662.html?cor=IE",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=44912269754&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/097662IE_bd18f620_4557_4bac_8973_31b62bc6eb30_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 24.8,
-   "variacoes": 6
   },
   {
    "id": "awin:17652:45777188281",
@@ -191,7 +210,7 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/028667ID_4547998d_4251_4e46_b669_811c1d932f6e_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 20.8,
-   "variacoes": 2
+   "variacoes": 3
   }
  ]
 }
