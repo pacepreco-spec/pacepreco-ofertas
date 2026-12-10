@@ -1,8 +1,27 @@
 {
- "gerado_em": "2026-12-10T07:07-03:00",
- "total_analisado": 2745,
- "total_ofertas": 2,
+ "gerado_em": "2026-12-10T09:36-03:00",
+ "total_analisado": 2746,
+ "total_ofertas": 3,
  "ofertas": [
+  {
+   "id": "awin:17652:47099361968",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#prova",
+   "produto": "Tênis Nike Zoom Fly 6 Feminino",
+   "preco": 854.99,
+   "preco_referencia": 1499.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-feminino-058279.html?cor=MU",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47099361968&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/058279MU_38e6bbed_bf37_4714_836d_ef62efd2ce17_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 43.0,
+   "variacoes": 1
+  },
   {
    "id": "awin:17652:40901615195",
    "canal": "awin",
