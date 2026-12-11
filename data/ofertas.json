@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-10T21:12-03:00",
- "total_analisado": 2744,
- "total_ofertas": 4,
+ "gerado_em": "2026-12-11T06:51-03:00",
+ "total_analisado": 2734,
+ "total_ofertas": 2,
  "ofertas": [
   {
    "id": "awin:17652:47050702745",
@@ -39,44 +39,6 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/030108NX_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 30.0,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:17652:45350850164",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#iniciante",
-   "produto": "Tênis Nike Air Winflo 12 Realtree Masculino",
-   "preco": 499.99,
-   "preco_referencia": 632.49,
-   "base_desconto": "mediana_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-air-winflo-12-realtree-masculino-110428.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=45350850164&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/110428ID_0aba372c_3007_4d62_802d_47844ab64b22_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 20.9,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:17652:45777188281",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#iniciante",
-   "produto": "Tênis Nike Air Winflo 12 Print Feminino",
-   "preco": 499.99,
-   "preco_referencia": 632.49,
-   "base_desconto": "mediana_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-air-winflo-12-print-feminino-110242.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=45777188281&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/110242ID_8f8ee3ab_6d47_4031_b3e0_d3f713b13a21_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 20.9,
    "variacoes": 1
   }
  ]
