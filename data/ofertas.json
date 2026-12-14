@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-13T21:00-03:00",
- "total_analisado": 2768,
- "total_ofertas": 4,
+ "gerado_em": "2026-12-14T07:25-03:00",
+ "total_analisado": 2758,
+ "total_ofertas": 3,
  "ofertas": [
   {
    "id": "awin:17652:45998848689",
@@ -12,33 +12,14 @@
    "uso_sugerido": "",
    "produto": "Shorts Dri-FIT Nike ACG Trail Feminino",
    "preco": 305.99,
-   "preco_referencia": 437.48,
+   "preco_referencia": 435.39,
    "base_desconto": "mediana_historico",
    "url_produto": "https://www.nike.com.br/shorts-dri-fit-nike-acg-trail-feminino-095941.html?cor=ND",
    "link_afiliado": "https://www.awin1.com/pclick.php?p=45998848689&a=3164229&m=17652",
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/095941ND_4ffded62_b9bd_408b_8829_92bf06e70d01_bgclean.jpg",
    "tamanhos": "",
-   "desconto_pct": 30.1,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:17652:40901615195",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Tênis Nike V2K RUN Masculino",
-   "preco": 629.99,
-   "preco_referencia": 899.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-v2k-run-030108.html?cor=NX",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=40901615195&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/030108NX_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 30.0,
+   "desconto_pct": 29.7,
    "variacoes": 1
   },
   {
@@ -50,14 +31,14 @@
    "uso_sugerido": "",
    "produto": "Tênis Nike Rejuven8 Run Feminino",
    "preco": 675.99,
-   "preco_referencia": 945.61,
+   "preco_referencia": 917.8,
    "base_desconto": "mediana_historico",
    "url_produto": "https://www.nike.com.br/tenis-nike-rejuven8-run-feminino-109704.html?cor=BP",
    "link_afiliado": "https://www.awin1.com/pclick.php?p=44504374349&a=3164229&m=17652",
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/109704BP_1bb83811_aed0_415c_98ff_3afd4436a67e_bgclean.jpg",
    "tamanhos": "",
-   "desconto_pct": 28.5,
+   "desconto_pct": 26.3,
    "variacoes": 1
   },
   {
