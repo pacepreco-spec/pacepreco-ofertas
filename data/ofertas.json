@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-16T16:40-03:00",
- "total_analisado": 2840,
- "total_ofertas": 7,
+ "gerado_em": "2026-12-16T17:42-03:00",
+ "total_analisado": 2824,
+ "total_ofertas": 6,
  "ofertas": [
   {
    "id": "awin:118977:46566696746",
@@ -20,25 +20,6 @@
    "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-on-running-cloudsurfer-max-feminino-azul-38-6ad78d0a28e1e-large.jpg",
    "tamanhos": "38",
    "desconto_pct": 37.0,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:17652:47155265083",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Camiseta Dri-FIT Nike Run Swoosh Masculina",
-   "preco": 99.74,
-   "preco_referencia": 149.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/camiseta-dri-fit-nike-run-swoosh-masculina-063036.html?cor=IG",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47155265083&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/063036IG_db7c86b5_b28a_40ed_aff4_caf3db7f0b38_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 33.5,
    "variacoes": 1
   },
   {
