@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-17T07:44-03:00",
- "total_analisado": 2833,
+ "gerado_em": "2026-12-17T08:39-03:00",
+ "total_analisado": 2815,
  "total_ofertas": 11,
  "ofertas": [
   {
@@ -175,25 +175,6 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:47163908160",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Tênis Nike Interact Run Feminino",
-   "preco": 461.69,
-   "preco_referencia": 599.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-interact-run-feminino-027347.html?cor=5C",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47163908160&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0273475C_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 23.1,
-   "variacoes": 1
-  },
-  {
    "id": "awin:17652:44183881853",
    "canal": "awin",
    "loja": "Nike BR",
@@ -208,6 +189,25 @@
    "link_afiliado": "https://www.awin1.com/pclick.php?p=44183881853&a=3164229&m=17652",
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/10970915_5e10c794_890b_4c2b_ba5a_762daf83d6f3_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 23.1,
+   "variacoes": 1
+  },
+  {
+   "id": "awin:17652:47163908160",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Tênis Nike Interact Run Feminino",
+   "preco": 461.69,
+   "preco_referencia": 599.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-interact-run-feminino-027347.html?cor=5C",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47163908160&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0273475C_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 23.1,
    "variacoes": 1
