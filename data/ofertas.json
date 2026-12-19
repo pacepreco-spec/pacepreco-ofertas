@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-18T20:30-03:00",
- "total_analisado": 2831,
+ "gerado_em": "2026-12-19T05:40-03:00",
+ "total_analisado": 2825,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -58,25 +58,6 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/109704BP_1bb83811_aed0_415c_98ff_3afd4436a67e_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 48.0,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:118977:46566696383",
-   "canal": "awin",
-   "loja": "Lauri Esporte",
-   "beneficio_loja": "10% off no Pix; cupom LAURI10 (10% na primeira compra); frete grátis",
-   "marca": "on",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis On Running Cloudsurfer Max Feminino Azul",
-   "preco": 755.1,
-   "preco_referencia": 1399.0,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.lauriesporte.com.br/tenis-on-running-cloudsurfer-max-feminino-azul/p",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46566696383&a=3164229&m=118977",
-   "link_pronto": true,
-   "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-on-running-cloudsurfer-max-feminino-azul-37-6afb34fcd1dc8-large.jpg",
-   "tamanhos": "37",
-   "desconto_pct": 46.0,
    "variacoes": 1
   },
   {
@@ -572,6 +553,25 @@
    "tamanhos": "",
    "desconto_pct": 34.0,
    "variacoes": 1
+  },
+  {
+   "id": "awin:17652:47180142343",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Regata Nike Dri-FIT Run Swift Feminina",
+   "preco": 199.99,
+   "preco_referencia": 299.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/regata-nike-drii-fit-run-swift-feminina-030019.html?cor=IE",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180142343&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/030019IE_d2a5e6be_e287_4aa7_a0b4_0b36049e53c4_bgclean.jpg",
+   "tamanhos": "preto, verde",
+   "desconto_pct": 33.3,
+   "variacoes": 2
   }
  ]
 }
