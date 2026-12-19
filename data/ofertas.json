@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-19T18:31-03:00",
- "total_analisado": 2812,
+ "gerado_em": "2026-12-19T19:32-03:00",
+ "total_analisado": 2808,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -172,25 +172,6 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/028183MT_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 42.5,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:17652:47180143399",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Meia Nike Running Crew Unissex - branco",
-   "preco": 104.49,
-   "preco_referencia": 179.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/meia-nike-running-crew-unissex-059511.html?cor=51",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180143399&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05951151_b15bc8fa_4563_44d9_a624_8ebd01cead54_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 41.9,
    "variacoes": 1
   },
   {
@@ -572,6 +553,25 @@
    "tamanhos": "branco, verde",
    "desconto_pct": 33.3,
    "variacoes": 2
+  },
+  {
+   "id": "awin:17652:47180143928",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Blusão Dri-FIT Nike Run Swoosh Fleece Masculino - cinza",
+   "preco": 337.49,
+   "preco_referencia": 499.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/m-nk-df-rn-swoosh-flc-crew-075428.html?cor=7T",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180143928&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0754287T_ee624639_f659_4b4b_8f5b_07037469f241_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 32.5,
+   "variacoes": 1
   }
  ]
 }
