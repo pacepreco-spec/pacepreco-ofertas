@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-19T12:34-03:00",
- "total_analisado": 2819,
+ "gerado_em": "2026-12-19T13:38-03:00",
+ "total_analisado": 2818,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -249,25 +249,6 @@
    "tamanhos": "",
    "desconto_pct": 40.2,
    "variacoes": 1
-  },
-  {
-   "id": "awin:17652:47180142624",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#prova",
-   "produto": "Tênis Nike Zoom Fly 6 Masculino",
-   "preco": 899.99,
-   "preco_referencia": 1499.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-masculino-056330.html?cor=17",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180142624&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05633017_16a3dae6_3869_4aba_8ad9_3733cbbc1663_bgclean.jpg",
-   "tamanhos": "azul, branco",
-   "desconto_pct": 40.0,
-   "variacoes": 2
   },
   {
    "id": "awin:17652:47180143017",
@@ -570,6 +551,25 @@
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/030019IE_d2a5e6be_e287_4aa7_a0b4_0b36049e53c4_bgclean.jpg",
    "tamanhos": "preto, verde",
+   "desconto_pct": 33.3,
+   "variacoes": 2
+  },
+  {
+   "id": "awin:17652:47180145701",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Camiseta Dri-FIT Nike Run DNA 2 Masculina",
+   "preco": 119.99,
+   "preco_referencia": 179.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/camiseta-dri-fit-nike-run-dna-2-masculina-106540.html?cor=51",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180145701&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/10654051_954e6162_da7e_4d3f_8942_63af4ef112c1_bgclean.jpg",
+   "tamanhos": "branco, verde",
    "desconto_pct": 33.3,
    "variacoes": 2
   }
