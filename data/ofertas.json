@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-20T18:47-03:00",
- "total_analisado": 2782,
+ "gerado_em": "2026-12-20T19:46-03:00",
+ "total_analisado": 2779,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -78,25 +78,6 @@
    "tamanhos": "branco, preto, rosa, roxo",
    "desconto_pct": 44.7,
    "variacoes": 4
-  },
-  {
-   "id": "awin:17652:47180142386",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Camiseta Nike Run Energy Masculina - preto",
-   "preco": 99.99,
-   "preco_referencia": 179.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/camiseta-nike-run-energy-masculina-030140.html?cor=ID",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180142386&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/030140ID_8791a1a6_7241_4556_ad5a_2dd39b9bb540_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 44.4,
-   "variacoes": 1
   },
   {
    "id": "awin:17652:47180141878",
@@ -571,6 +552,25 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0754287T_ee624639_f659_4b4b_8f5b_07037469f241_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 32.5,
+   "variacoes": 1
+  },
+  {
+   "id": "awin:17652:47180144199",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#estabilidade",
+   "produto": "Tênis Nike Structure Plus - azul",
+   "preco": 899.99,
+   "preco_referencia": 1299.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/nike-structure-plus-095000.html?cor=15",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180144199&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/09500015_c4ab6440_cffe_4a5b_8978_7a561d955bb2_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 30.8,
    "variacoes": 1
   }
  ]
