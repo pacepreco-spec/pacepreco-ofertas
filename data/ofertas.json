@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-21T12:50-03:00",
- "total_analisado": 2762,
+ "gerado_em": "2026-12-21T13:48-03:00",
+ "total_analisado": 2764,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -61,23 +61,23 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:47180142677",
+   "id": "awin:17652:47204091820",
    "canal": "awin",
    "loja": "Nike BR",
    "beneficio_loja": "",
    "marca": "nike",
    "uso_sugerido": "#prova",
    "produto": "Tênis Nike Zoom Fly 6 Feminino",
-   "preco": 829.99,
+   "preco": 799.99,
    "preco_referencia": 1499.99,
    "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-feminino-058279.html?cor=ND",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180142677&a=3164229&m=17652",
+   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-feminino-058279.html?cor=A1",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47204091820&a=3164229&m=17652",
    "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/058279ND_d67a9e3f_c9b6_4f54_bda4_df55aaa28596_bgclean.jpg",
-   "tamanhos": "branco, preto, rosa, roxo",
-   "desconto_pct": 44.7,
-   "variacoes": 4
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/058279A1_c0fb5235_97b5_4dea_97fc_addf34d15eeb_bgclean.jpg",
+   "tamanhos": "amarelo, branco, preto, rosa, roxo",
+   "desconto_pct": 46.7,
+   "variacoes": 5
   },
   {
    "id": "awin:17652:47180141878",
