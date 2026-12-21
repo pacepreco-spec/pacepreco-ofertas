@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-20T20:41-03:00",
- "total_analisado": 2779,
+ "gerado_em": "2026-12-21T05:59-03:00",
+ "total_analisado": 2774,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -308,25 +308,6 @@
    "variacoes": 2
   },
   {
-   "id": "awin:118977:46566696466",
-   "canal": "awin",
-   "loja": "Lauri Esporte",
-   "beneficio_loja": "10% off no Pix; cupom LAURI10 (10% na primeira compra); frete grátis",
-   "marca": "on",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis On Running Cloudsurfer 2 Masculino Preto",
-   "preco": 755.1,
-   "preco_referencia": 1199.0,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.lauriesporte.com.br/tenis-on-running-cloudsurfer-2-masculino-preto/p",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46566696466&a=3164229&m=118977",
-   "link_pronto": true,
-   "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-on-running-cloudsurfer-2-masculino-preto-41-6afefaeb31f10-large.jpg",
-   "tamanhos": "41",
-   "desconto_pct": 37.0,
-   "variacoes": 1
-  },
-  {
    "id": "awin:17652:47180144823",
    "canal": "awin",
    "loja": "Nike BR",
@@ -572,6 +553,25 @@
    "tamanhos": "",
    "desconto_pct": 30.8,
    "variacoes": 1
+  },
+  {
+   "id": "awin:17652:47180144326",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#estabilidade",
+   "produto": "Tênis Nike Structure Plus Feminino",
+   "preco": 899.99,
+   "preco_referencia": 1299.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/wmns-nike-structure-plus-095469.html?cor=IE",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180144326&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/095469IE_8dad289c_5023_4cc4_bc03_747088360540_bgclean.jpg",
+   "tamanhos": "rosa, verde",
+   "desconto_pct": 30.8,
+   "variacoes": 2
   }
  ]
 }
