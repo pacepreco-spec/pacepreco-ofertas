@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-21T18:41-03:00",
- "total_analisado": 2763,
+ "gerado_em": "2026-12-21T19:41-03:00",
+ "total_analisado": 2760,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -115,7 +115,7 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/028658IE_0db2861b_2762_46ab_b742_a5b7d82c5b4f_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 42.9,
-   "variacoes": 2
+   "variacoes": 1
   },
   {
    "id": "awin:17652:47180141882",
@@ -441,25 +441,6 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:47180141854",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Tênis Nike V2K Run Feminino - branco",
-   "preco": 589.99,
-   "preco_referencia": 899.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-v2k-run-feminino-028491.html?cor=5F",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180141854&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0284915F_78a696ee_a087_4bb6_87be_84a38b5eca89_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 34.4,
-   "variacoes": 1
-  },
-  {
    "id": "awin:17652:47180144060",
    "canal": "awin",
    "loja": "Nike BR",
@@ -572,6 +553,25 @@
    "tamanhos": "rosa, verde",
    "desconto_pct": 30.8,
    "variacoes": 2
+  },
+  {
+   "id": "awin:17652:47180145474",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#rodagem",
+   "produto": "Tênis Nike Air Zoom Pegasus Premium 42 Feminino - bege",
+   "preco": 765.99,
+   "preco_referencia": 1099.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-air-zoom-pegasus-premium-42-feminino-104931.html?cor=51",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180145474&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/10493151_b8fd3062_40c7_4a7d_bf9d_ac067abad36b_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 30.4,
+   "variacoes": 1
   }
  ]
 }
