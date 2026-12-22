@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-22T12:49-03:00",
- "total_analisado": 2751,
+ "gerado_em": "2026-12-22T13:50-03:00",
+ "total_analisado": 2748,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -21,25 +21,6 @@
    "tamanhos": "amarelo, azul, branca, branco, roxo",
    "desconto_pct": 56.5,
    "variacoes": 6
-  },
-  {
-   "id": "awin:17652:47180146230",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Tênis Nike Rejuven8 Run Feminino - marrom",
-   "preco": 675.99,
-   "preco_referencia": 1299.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-rejuven8-run-feminino-109704.html?cor=BP",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180146230&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/109704BP_1bb83811_aed0_415c_98ff_3afd4436a67e_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 48.0,
-   "variacoes": 1
   },
   {
    "id": "awin:17652:47180141878",
@@ -134,25 +115,6 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0816000L_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 41.2,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:17652:47180146232",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "#longao",
-   "produto": "Tênis Nike Zoom Vomero 5 Masculino - azul",
-   "preco": 775.99,
-   "preco_referencia": 1299.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-vomero-5-masculino-109709.html?cor=15",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180146232&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/10970915_5e10c794_890b_4c2b_ba5a_762daf83d6f3_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 40.3,
    "variacoes": 1
   },
   {
@@ -289,25 +251,6 @@
    "variacoes": 1
   },
   {
-   "id": "awin:17652:47180143684",
-   "canal": "awin",
-   "loja": "Nike BR",
-   "beneficio_loja": "",
-   "marca": "nike",
-   "uso_sugerido": "",
-   "produto": "Camiseta Nike Sportswear Vintage Run Feminina - branco",
-   "preco": 159.99,
-   "preco_referencia": 249.99,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.nike.com.br/camiseta-nike-sportswear-vintage-run-feminina-061382.html?cor=52",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180143684&a=3164229&m=17652",
-   "link_pronto": true,
-   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/06138252_a695e029_923e_41a0_903d_71e3c0825857_bgclean.jpg",
-   "tamanhos": "",
-   "desconto_pct": 36.0,
-   "variacoes": 1
-  },
-  {
    "id": "awin:17652:47180142675",
    "canal": "awin",
    "loja": "Nike BR",
@@ -325,6 +268,25 @@
    "tamanhos": "amarelo, branco, preto, rosa, roxo",
    "desconto_pct": 35.3,
    "variacoes": 5
+  },
+  {
+   "id": "awin:17652:47180146230",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "",
+   "produto": "Tênis Nike Rejuven8 Run Feminino - marrom",
+   "preco": 849.99,
+   "preco_referencia": 1299.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-rejuven8-run-feminino-109704.html?cor=BP",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180146230&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/109704BP_1bb83811_aed0_415c_98ff_3afd4436a67e_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 34.6,
+   "variacoes": 1
   },
   {
    "id": "awin:17652:47180142343",
@@ -572,6 +534,44 @@
    "tamanhos": "branco, laranja, preto",
    "desconto_pct": 26.0,
    "variacoes": 4
+  },
+  {
+   "id": "awin:17652:47180142625",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#prova",
+   "produto": "Tênis Nike Zoom Fly 6 Masculino - branco",
+   "preco": 1119.99,
+   "preco_referencia": 1499.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-masculino-056330.html?cor=55",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180142625&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/05633055_f8c4c78e_5477_44b9_bdaf_3deb3af2a34d_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 25.3,
+   "variacoes": 1
+  },
+  {
+   "id": "awin:17652:47180146044",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#prova",
+   "produto": "Tênis Nike Zoom Fly 6 Masculino - multicolor",
+   "preco": 1119.99,
+   "preco_referencia": 1499.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-fly-6-masculino-107756.html?cor=ND",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180146044&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/107756ND_6e4c6bbc_1aef_4ffc_ab07_158411b8eb5a_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 25.3,
+   "variacoes": 1
   }
  ]
 }
