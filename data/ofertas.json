@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-22T18:37-03:00",
- "total_analisado": 2747,
+ "gerado_em": "2026-12-22T19:40-03:00",
+ "total_analisado": 2748,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -56,9 +56,9 @@
    "link_afiliado": "https://www.awin1.com/pclick.php?p=47180141882&a=3164229&m=17652",
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0286673Y_ba94b436_9e40_4620_af22_8de75c7461ad_bgclean.jpg",
-   "tamanhos": "azul, branca, preto, rosa",
+   "tamanhos": "azul, branca, branco, preto, rosa",
    "desconto_pct": 42.9,
-   "variacoes": 5
+   "variacoes": 6
   },
   {
    "id": "awin:17652:47180141758",
@@ -398,7 +398,7 @@
    "link_afiliado": "https://www.awin1.com/pclick.php?p=47180144760&a=3164229&m=17652",
    "link_pronto": true,
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0977360L_9c790987_e55c_4a00_ae34_baecd1f6c9c7_bgclean.jpg",
-   "tamanhos": "branca, branco, preto, verde",
+   "tamanhos": "azul, branca, branco, preto, verde",
    "desconto_pct": 30.0,
    "variacoes": 11
   },
