@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-22T20:37-03:00",
- "total_analisado": 2748,
+ "gerado_em": "2026-12-23T12:42-03:00",
+ "total_analisado": 2743,
  "total_ofertas": 30,
  "ofertas": [
   {
@@ -153,25 +153,6 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/029481P1_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 37.5,
-   "variacoes": 1
-  },
-  {
-   "id": "awin:118977:46566697440",
-   "canal": "awin",
-   "loja": "Lauri Esporte",
-   "beneficio_loja": "10% off no Pix; cupom LAURI10 (10% na primeira compra); frete grátis",
-   "marca": "on",
-   "uso_sugerido": "#rodagem",
-   "produto": "Tênis On Running Cloudsurfer 2 Feminino Preto",
-   "preco": 755.1,
-   "preco_referencia": 1199.0,
-   "base_desconto": "preco_tabela_sem_historico",
-   "url_produto": "https://www.lauriesporte.com.br/tenis-on-running-cloudsurfer-2-feminino-preto/p",
-   "link_afiliado": "https://www.awin1.com/pclick.php?p=46566697440&a=3164229&m=118977",
-   "link_pronto": true,
-   "imagem": "https://images.yampi.me/assets/stores/lauri-esporte/uploads/images/tenis-on-running-cloudsurfer-2-feminino-preto-40-6afb34599cef5-large.jpg",
-   "tamanhos": "40",
-   "desconto_pct": 37.0,
    "variacoes": 1
   },
   {
@@ -571,6 +552,25 @@
    "imagem": "https://imgnike-a.akamaihd.net/1500x1500/107756ND_6e4c6bbc_1aef_4ffc_ab07_158411b8eb5a_bgclean.jpg",
    "tamanhos": "",
    "desconto_pct": 25.3,
+   "variacoes": 1
+  },
+  {
+   "id": "awin:17652:47180140606",
+   "canal": "awin",
+   "loja": "Nike BR",
+   "beneficio_loja": "",
+   "marca": "nike",
+   "uso_sugerido": "#longao",
+   "produto": "Tênis Nike Zoom Vomero 5 Masculino - cinza",
+   "preco": 987.99,
+   "preco_referencia": 1299.99,
+   "base_desconto": "preco_tabela_sem_historico",
+   "url_produto": "https://www.nike.com.br/tenis-nike-zoom-vomero-5-masculino-006861.html?cor=7T",
+   "link_afiliado": "https://www.awin1.com/pclick.php?p=47180140606&a=3164229&m=17652",
+   "link_pronto": true,
+   "imagem": "https://imgnike-a.akamaihd.net/1500x1500/0068617T_bgclean.jpg",
+   "tamanhos": "",
+   "desconto_pct": 24.0,
    "variacoes": 1
   }
  ]
